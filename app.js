@@ -28,7 +28,7 @@ class MinesweeperApp {
 
     // On mobile, force Easy difficulty
     const isMobile = window.innerWidth < 768;
-    if (isMobile && (this.currentDifficulty === 'MEDIUM' || this.currentDifficulty === 'HARD')) {
+    if (window.innerWidth < 640 && this.currentDifficulty === 'HARD') {
       this.currentDifficulty = 'EASY';
     }
 
@@ -138,7 +138,7 @@ class MinesweeperApp {
     const difficultySelect = document.getElementById('difficulty-select');
     if (!difficultySelect) return;
 
-    const isMobile = window.innerWidth < 768;
+    const isMobile = window.innerWidth < 640;
     const options = difficultySelect.querySelectorAll('option');
 
     options.forEach(option => {
@@ -149,7 +149,7 @@ class MinesweeperApp {
     });
 
     // If on mobile and Medium/Hard is selected, switch to Easy
-    if (isMobile && (this.currentDifficulty === 'MEDIUM' || this.currentDifficulty === 'HARD')) {
+    if (window.innerWidth < 640 && this.currentDifficulty === 'HARD') {
       this.currentDifficulty = 'EASY';
       difficultySelect.value = 'EASY';
       this.storage.setItem('minesweeper-difficulty', 'EASY');

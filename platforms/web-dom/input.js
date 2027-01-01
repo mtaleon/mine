@@ -18,6 +18,7 @@ export class DOMInput {
     this.startCell = null; // {x, y} coordinates of touched cell
     this.activePointerId = null; // Track which pointer is active
     this.preventNextClick = false; // Block ghost clicks
+    this.flagMode = false;
 
     // Tuning parameters (optimized for mobile flagging ease)
     this.longPressThreshold = 300; // ms - SHORT for easy flagging
@@ -31,6 +32,7 @@ export class DOMInput {
   init() {
     this.boardElement = document.getElementById('board');
     this.resetButton = document.getElementById('reset-button');
+    this._setupFlagToggle();
 
     if (!this.boardElement) {
       throw new Error('Board element not found');
@@ -182,8 +184,8 @@ export class DOMInput {
         return;
       }
 
-      // Normal tap/click - reveal cell
-      this.events.emit('cell:clicked', this.startCell);
+      // Normal tap/click - reveal, or flag in flag mode
+      this.events.emit(this.flagMode ? 'cell:rightclicked' : 'cell:clicked', this.startCell);
       this._cleanup();
     });
 
@@ -191,6 +193,16 @@ export class DOMInput {
     this.boardElement.addEventListener('pointercancel', (e) => {
       if (e.pointerId !== this.activePointerId) return;
       this._cleanup();
+    });
+  }
+
+  _setupFlagToggle() {
+    const btn = document.getElementById('flag-toggle');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      this.flagMode = !this.flagMode;
+      btn.classList.toggle('active', this.flagMode);
+      btn.setAttribute('aria-pressed', String(this.flagMode));
     });
   }
 

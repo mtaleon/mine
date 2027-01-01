@@ -441,7 +441,7 @@ body {
 }
 
 /* Mobile-only difficulties */
-@media (max-width: 767px) {
+@media (max-width: 639px) {
   #difficulty-select option.desktop-only {
     display: none;
   }
@@ -803,3 +803,24 @@ body {
     padding: 8px 12px;
   }
 }
+
+#flag-toggle {
+  font-size: 1.1rem;
+  line-height: 1;
+  padding: 0.3rem 0.45rem;
+  border: 1.5px solid #bdc3c7;
+  border-radius: 4px;
+  background: white;
+  cursor: pointer;
+  opacity: 0.45;
+  filter: grayscale(0.8);
+}
+#flag-toggle.active {
+  opacity: 1;
+  filter: none;
+  background: #fdecea;
+  border-color: #e74c3c;
+  box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.35);
+}
+.controls { max-width: 96%; box-sizing: border-box; }
+.controls > * { flex-shrink: 1; min-width: 0; }

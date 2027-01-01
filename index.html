@@ -37,11 +37,11 @@
         <span class="stat-value" id="mines-remaining">10</span>
       </div>
 
-      <span class="icon">💣</span>
+      <button id="flag-toggle" aria-pressed="false" title="Flag mode">🚩</button>
 
       <select id="difficulty-select">
         <option value="EASY" data-i18n="difficulty.easy">Easy</option>
-        <option value="MEDIUM" class="desktop-only" data-i18n="difficulty.medium">Medium</option>
+        <option value="MEDIUM" data-i18n="difficulty.medium">Medium</option>
         <option value="HARD" class="desktop-only" data-i18n="difficulty.hard">Hard</option>
       </select>
 
@@ -70,8 +70,8 @@
 
       <h3 data-i18n="help.section.controls">Controls</h3>
       <ul>
-        <li data-i18n="help.controls.reveal">Left-click to reveal a cell</li>
-        <li data-i18n="help.controls.flag">Right-click to place/remove a flag</li>
+        <li data-i18n="help.controls.leftClick">Left-click to reveal a cell</li>
+        <li data-i18n="help.controls.rightClick">Right-click to place/remove a flag</li>
         <li data-i18n="help.controls.numbers">Numbers show how many mines are adjacent to that cell</li>
       </ul>
 
@@ -98,7 +98,7 @@
   <footer class="footer">
     <p class="footer-text" data-i18n="branding.footer">An Octile Universe game</p>
     <p class="footer-links">
-      <a href="https://octile.eu.cc" target="_blank" data-i18n="branding.octileLink">Octile</a> ·
+      <a href="https://app.octile.eu.cc" target="_blank" data-i18n="branding.octileLink">Octile</a> ·
       <a href="mailto:octileapp+mine@googlegroups.com" data-i18n="footer.contact">Contact</a>
     </p>
   </footer>

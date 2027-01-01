@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{margin:0;box-sizing:border-box;font-family:-apple-system,Helvetica,sans-serif}
+body{width:540px;height:900px;background:linear-gradient(#2a1a5e,#1a1a2e);color:#fff;overflow:hidden}
+h1{font-size:44px;line-height:1.15;padding:44px 36px 10px}
+p{font-size:22px;color:#cbbcff;padding:0 36px 24px}
+.frame{height:740px;overflow:hidden}
+.frame img{width:540px;margin-top:-150px}
+</style>
+<h1 id="t"></h1><p id="s"></p>
+<div class="frame"><img id="i"></div>
+<script>
+const q=new URLSearchParams(location.search);
+t.textContent=q.get('t'); s.textContent=q.get('s'); i.src=q.get('img');
+</script>

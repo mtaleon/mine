@@ -825,3 +825,8 @@ body {
 .controls { max-width: 96%; box-sizing: border-box; }
 .controls > * { flex-shrink: 0; }
 .controls { gap: 0.45rem; padding: 0.4rem 0.5rem; }
+
+.footer { padding: 6px 12px; font-size: 0.72em; }
+.footer-text, .footer-links { display: inline; margin: 0 6px; }
+.help-version { text-align: center; color: #999; font-size: 0.8em; margin: 10px 0 0; }
+@media (max-height: 500px) { .footer { display: none; } }

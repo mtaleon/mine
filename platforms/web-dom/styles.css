@@ -823,4 +823,5 @@ body {
   box-shadow: 0 0 0 2px rgba(231, 76, 60, 0.35);
 }
 .controls { max-width: 96%; box-sizing: border-box; }
-.controls > * { flex-shrink: 1; min-width: 0; }
+.controls > * { flex-shrink: 0; }
+.controls { gap: 0.45rem; padding: 0.4rem 0.5rem; }

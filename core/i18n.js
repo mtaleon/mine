@@ -75,6 +75,9 @@ const translations = {
     'branding.octileLink': 'Octile',
 
     // Language toggle
+    'help.section.goal': 'Goal',
+    'help.goal': 'Reveal every safe cell. Numbers tell how many mines touch that cell.',
+    'ui.button.help': 'Help',
     'lang.toggle': '中文',
   },
 
@@ -151,6 +154,9 @@ const translations = {
     'branding.octileLink': 'Octile',
 
     // Language toggle
+    'help.section.goal': '目標',
+    'help.goal': '揭開所有安全格，數字表示相鄰地雷數。',
+    'ui.button.help': '說明',
     'lang.toggle': 'EN',
   },
 };

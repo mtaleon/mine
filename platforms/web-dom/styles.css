@@ -830,3 +830,11 @@ body {
 .footer-text, .footer-links { display: inline; margin: 0 6px; }
 .help-version { text-align: center; color: #999; font-size: 0.8em; margin: 10px 0 0; }
 @media (max-height: 500px) { .footer { display: none; } }
+@media (max-width: 480px) {
+  .controls { gap: 0.3rem; padding: 0.35rem 0.4rem; max-width: 98%; }
+  .stat { font-size: 0.85rem; }
+  #flag-toggle { padding: 0.25rem 0.35rem; font-size: 1rem; }
+  #difficulty-select { padding: 0.3rem 0.25rem; font-size: 0.75rem; }
+  #reset-button, #help-button { min-width: 32px; min-height: 32px; padding: 0.1rem; }
+  #lang-toggle { padding: 0.2rem 0.35rem; font-size: 0.8rem; }
+}

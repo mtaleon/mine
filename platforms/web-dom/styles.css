@@ -126,9 +126,9 @@ body {
 /* Language toggle button */
 #lang-toggle {
   font-size: 0.85rem;
-  background: rgba(255, 255, 255, 0.15);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  color: #ecf0f1;
+  background: white;
+  border: 1.5px solid #bdc3c7;
+  color: #2c3e50;
   cursor: pointer;
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
@@ -137,8 +137,8 @@ body {
 }
 
 #lang-toggle:hover {
-  background: rgba(255, 255, 255, 0.25);
-  border-color: rgba(255, 255, 255, 0.5);
+  background: #f7f9fa;
+  border-color: #95a5a6;
 }
 
 #lang-toggle:active {
